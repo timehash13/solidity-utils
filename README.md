@@ -28,7 +28,7 @@ If you'd like to contribute, this library is in need of:
 
 - More functionality
 - More tests
-- [Other open feature requests](https://github.com/cryptofinlabs/cryptofin-solidity/labels/enhancement)
+- [Other open feature requests](https://github.com/timehash13/solidity-utils/labels/enhancement)
 
 ## v0.0.x
 This library is still relatively new and may have breaking changes in the future.
